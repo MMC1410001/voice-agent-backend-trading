@@ -1,0 +1,9 @@
+livekit-agents[cartesia,deepgram,openai,silero,google]~=1.2
+livekit-plugins-noise-cancellation~=0.2
+python-dotenv>=1.1.1
+aiohttp>=3.8.0
+Flask==3.1.1
+flask-cors==6.0.0
+waitress==3.0.2
+requests==2.31.0
+pyyaml==6.0
